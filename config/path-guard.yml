@@ -1,0 +1,6 @@
+# PATH Guard settings.
+# Flat scalar keys keep the parser small enough for POSIX shell.
+separator: ":"
+warn_missing: true
+ignore: "/snap/bin:/opt/legacy"
+report_file: ""
